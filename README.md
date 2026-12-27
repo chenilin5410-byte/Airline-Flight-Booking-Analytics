@@ -12,24 +12,24 @@ Which flight routes are the most popular among the passengers?
 
 
 ## Data Resourse
-This dataset is from kaggle: Airline Data Analysis 
-Author: fiazbhk. 
-Link: https://www.kaggle.com/datasets/fiazbhk/airline-data-analysis. 
+This dataset is from kaggle: Airline Data Analysis.  
+Author: fiazbhk  
+Link: https://www.kaggle.com/datasets/fiazbhk/airline-data-analysis  
 License: Unknown
 
 ## Mathodology
-1. Tools 
+1. Tools   
   - MS SQL Server 2022
 
-2. Export data as csv
+2. Export data as csv  
   - Please download the file from Kaggle resource first.
   
-4. Create database and tables
+3. Create database and tables  
   - Check file: 1_Create_Table.sql
 
-4. Adjust Tables
+4. Adjust Tables  
   - Check file: 2_Adjust_Table.sql
 
-5. Query for analytic questions
+5. Query for analytic questions 
   - Check file: 3_Query_AirlineBooking.sql
 
