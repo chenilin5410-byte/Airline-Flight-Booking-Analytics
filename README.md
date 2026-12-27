@@ -33,3 +33,7 @@ License: Unknown
 5. Query for analytic questions 
   - Check file: 3_Query_AirlineBooking.sql
 
+## ERD and schema
+<img width="1146" height="1130" alt="image" src="https://github.com/user-attachments/assets/553e3308-7d1b-43d9-8652-4c6167c263ba" />
+
+
